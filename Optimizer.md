@@ -27,3 +27,11 @@ The parameters are, as follows:
 * `name` - this is the name of the model
 * `hypotheses` - this is a list of hypotheses to generate for the optimizer 
 * `lambda_time` - a scaling factor for the influence of time
+
+
+## Hypothesis types
+### False positive (P_FP)
+
+### Initializing (P_init)
+
+### Terminating (P_term)
