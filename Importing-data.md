@@ -11,6 +11,28 @@ The basic structure is the same for all of these. Details are below:
 
 ### Native PyTrackObject usage
 
+In the simplest form, a set of objects to track can be described using `btypes.PyTrackObject` primitives. In this example, we make a list of objects, that can be passed to the tracker:
+
+```python
+
+from btrack.btypes import PyTrackObject
+
+obj = PyTrackObject()
+obj.ID
+obj.x = 10.0
+obj.y = 5.0
+obj.z = 0.0
+obj.t = 0 
+obj.label = 0
+obj.dummy = False 
+obj.states = 1
+
+# make a list of objects to pass to the tracker
+objects_to_track = [obj]
+```
+
+
+
 ### JSON usage
 
 ```json
