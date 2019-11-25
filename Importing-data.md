@@ -18,7 +18,7 @@ In the simplest form, a set of objects to track can be described using `btypes.P
 from btrack.btypes import PyTrackObject
 
 obj = PyTrackObject()
-obj.ID
+obj.ID = 1                # NOTE(arl): each object should have a unique ID
 obj.x = 10.0
 obj.y = 5.0
 obj.z = 0.0
