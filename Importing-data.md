@@ -14,7 +14,7 @@ The basic structure is the same for all of these. Details are below:
 In the simplest form, a set of objects to track can be described using `btypes.PyTrackObject` primitives. In this example, we make a list of objects, that can be passed to the tracker:
 
 ```python
-
+import btrack
 from btrack.btypes import PyTrackObject
 
 obj = PyTrackObject()
@@ -29,6 +29,19 @@ obj.states = 1
 
 # make a list of objects to pass to the tracker
 objects_to_track = [obj]
+
+with btrack.BayesianTracker() as tracker:
+    # configure tracker 
+    ... 
+
+    # add your objects 
+    tracker.append(objects_to_track)
+
+    # track them 
+    tracker.track()
+
+
+
 ```
 
 
